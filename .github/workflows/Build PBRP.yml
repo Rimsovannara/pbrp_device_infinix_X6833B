@@ -145,7 +145,7 @@ jobs:
       - name: Upload PBRP build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: PBRP-${{ env.DEVICE_CODENAME }}-A13-${{ github.run_number }}
+          name: PBRP-${{ env.DEVICE_CODENAME }}-A14-${{ github.run_number }}
           path: artifacts/
           retention-days: 30
           if-no-files-found: error
